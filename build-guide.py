@@ -59,6 +59,9 @@ body = f"""
 <h2>Influencer School</h2>
 <p>Alongside campaigns, Blogstar Academy runs Influencer School — the first influencer school in Azerbaijan. The programme trains new creators in personal branding, storytelling, photography and videography, AI tools, digital marketing and working with brands. <a href="/academy/">About the programme →</a></p>
 
+<h2>For international brands</h2>
+<p>Entering Azerbaijan from abroad? We act as your local team — from influencer selection to the final report. <a href="/en/international-brands/">Work with Azerbaijani influencers →</a></p>
+
 <h2>Frequently asked questions</h2>
 <div class="faq">{"".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q,a in FAQ)}</div>
 """
